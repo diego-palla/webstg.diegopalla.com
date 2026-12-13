@@ -42,7 +42,8 @@ jobs:
           npm run build
 
       - name: Never index the staging site
-        run: printf 'User-agent: *\nDisallow: /\n' > site/dist/robots.txt
+        run: |
+          printf 'User-agent: *\nDisallow: /\n' > site/dist/robots.txt
 
       - name: Configure Pages
         uses: actions/configure-pages@v6
